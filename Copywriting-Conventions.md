@@ -1,1 +1,3 @@
-Welcome to the 2015-content wiki!
+* When referring to time, use **CEST** instead of CET (CEST is observed _from March to October_)
+
+* Use **front end** instead of front-end, frontend, or any other variations
