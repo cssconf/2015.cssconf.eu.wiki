@@ -2,3 +2,4 @@
 
 * Use **front end** instead of front-end, frontend, or any other variations
 
+* Time format: Month Date, Year - July 15, 2015
