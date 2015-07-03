@@ -1,5 +1,7 @@
 * **not-for-profit** (as opposed to non-profit)
 
+* We have a **Scholarships Intiative**, not program
+
 * **CSSconf** (as opposed to CSSConf)
 
 * When referring to time, use **CEST** instead of CET (CEST is observed _from March to October_)
