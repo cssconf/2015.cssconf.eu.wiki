@@ -1,6 +1,6 @@
 * **not-for-profit** (as opposed to non-profit)
 
-* We have a **Scholarships Intiative**, not program
+* **Scholarships Intiative**, not program
 
 * **CSSconf** (as opposed to CSSConf)
 
